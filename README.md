@@ -1,3 +1,5 @@
+[🇨🇳 中文](README.md) | [🇺🇸 English](README_EN.md)
+
 # 📈 时间序列预测分析器
 
 一个基于Python和Streamlit的交互式时间序列预测分析工具，支持多种预测算法和可视化对比。
